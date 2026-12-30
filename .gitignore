@@ -1,0 +1,7 @@
+logs/
+backups/
+*.log
+*.pem
+.env
+__pycache__/
+
